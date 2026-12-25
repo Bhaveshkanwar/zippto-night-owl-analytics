@@ -1,11 +1,43 @@
-# Zippto Night Owl dataset (v1.1)
+# Zippto Night Owl – Late-Night Order Profitability Analysis
 
-India AI Open, Round 2, Data Analyst (Build).
+## Project Overview
+An AI-ready business analytics project analysing whether late-night food delivery orders are profitable or loss-making. The project evaluates customer behaviour, delivery performance, refunds, city-wise profitability and a free-delivery experiment.
 
-- `orders.csv`: about 340,000 raw order rows over 16 weeks (from 3 August 2026), with promo codes, delivery fees, promised and delivered minutes, refunds (negative rows, status REFUNDED) and real-world mess: duplicates, city spellings, UTC and IST timestamps mixed (`source_system`), test orders.
-- `customers.csv`, `stores.csv`, `riders.csv`: dimensions.
-- `experiment_assignment.csv`: each customer's group (`free_delivery` or `control`) for the night free-delivery experiment.
-- `cost_sheet.json`, `cost_rider_by_hour.csv`: margin, packaging, night store and rider costs.
-- `questions.md`: the 12 business questions and the definitions to use.
+## Live Dashboard
+[Open Zippto Night Owl Dashboard](https://bhaveshkanwar-zippto-night-owl-analy-dashboardapp-public-sd84fc.streamlit.app/)
 
-v1.1 adds `questions.md` and this README. The data files are unchanged from v1.
+## Business Report
+[Download CFO Business Report](reports/Zippto_Night_Owl_CFO_Business_Report.pdf)
+
+## Key Findings
+- Total cleaned delivered orders: **316,981**
+- Night order share since launch: **16.89%**
+- Day contribution margin/order: **₹97.17**
+- Night contribution margin/order: **−₹22.78**
+- Night repeat customer rate: **85.72%**
+- Night refund rate: **2.72%**
+- Observed free-delivery experiment lift: **14.85%**
+
+## Tech Stack
+- Python
+- Pandas and NumPy
+- DuckDB
+- Streamlit
+- Plotly
+- SQL
+
+## Dashboard Features
+- Executive business summary
+- Day vs Night performance comparison
+- City-wise net GMV
+- Contribution margin analysis
+- City-wise night profitability
+- Refund and repeat customer analysis
+- Free-delivery experiment analysis
+- Business recommendations
+
+## Data Privacy
+The public dashboard uses aggregated datasets. Raw customer-level and order-level data containing identifiers are not published in this repository.
+
+## Repository
+[GitHub Repository](https://github.com/Bhaveshkanwar/zippto-night-owl-analytics)
