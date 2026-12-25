@@ -1,0 +1,47 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+# Intermediate analysis outputs
+data/zippto.duckdb
+data/orders_since_launch.csv
+data/experiment_customer_level.csv
+data/aov_analysis.csv
+data/city_net_gmv.csv
+data/city_night_contribution_margin.csv
+data/contribution_margin_summary.csv
+data/customer_night_order_counts.csv
+data/experiment_analysis.csv
+data/ontime_analysis.csv
+data/refund_analysis.csv
+data/refund_analysis_linked.csv
+# Raw customer-level data
+customers.csv
+experiment_assignment.csv
+data/experiment_customer_level.csv
+data/customer_night_order_counts.csv
+
+# DuckDB database
+data/zippto.duckdb
+# Keep raw and individual-level datasets private
+orders.csv
+customers.csv
+riders.csv
+stores.csv
+experiment_assignment.csv
+
+# Private cleaned datasets
+data/cleaned_delivered_orders.csv
+data/cleaned_orders_with_refunds.csv
+data/cleaned_delivered_orders_public.csv
+data/cleaned_orders_with_refunds_public.csv
+
+# Keep only aggregated public reports
+data/*.csv
+data/*.duckdb
+
+# Local dashboard backup
+dashboard/app_backup.py
+dashboard/__pycache__/
